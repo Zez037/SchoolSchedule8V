@@ -6,25 +6,27 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="#FF1B2232">
+
     <TextView
         android:id="@+id/day"
         android:text="РАСПИСАНИЕ 8В"
         android:textColor="#FFFFFFFF"
         android:textStyle="bold"
         android:textSize="17sp"
-        android:letterSpacing="0.03"
         android:layout_width="match_parent"
         android:layout_height="wrap_content" />
-    <View
+
+    <TextView
+        android:text=""
+        android:background="#FF6F91FF"
         android:layout_width="36dp"
         android:layout_height="3dp"
-        android:layout_marginTop="8dp"
-        android:background="#FF6F91FF" />
+        android:layout_marginTop="8dp" />
+
     <TextView
         android:id="@+id/lessons"
         android:textColor="#FFE5EAF5"
         android:textSize="12sp"
-        android:lineSpacingExtra="4dp"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:paddingTop="10dp" />
